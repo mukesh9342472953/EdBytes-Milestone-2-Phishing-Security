@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Everyday Security & Phishing Checks – A practical cybersecurity awareness report and personal-security checklist." />
+  <title>EVERYDAY SECURITY &amp; PHISHING CHECKS</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Everyday Security and Phishing Checks Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+        </span>
+        <span class="brand-text">Everyday Security</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#introduction" class="nav-link">Introduction</a></li>
+          <li><a href="#phishing-analysis" class="nav-link">Phishing Analysis</a></li>
+          <li><a href="#security-actions" class="nav-link">5 Security Actions</a></li>
+          <li><a href="#think-before-click" class="nav-link">Think Before You Click</a></li>
+          <li><a href="#testing" class="nav-link">Testing</a></li>
+          <li><a href="#conclusion" class="nav-link">Conclusion</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Banner -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-inner">
+        <div class="hero-badge">
+          <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+          </svg>
+          <span>EdBytes Internship &bull; Milestone 2 Report</span>
+        </div>
+        <h1 id="heroTitle" class="hero-title">EVERYDAY SECURITY &amp; PHISHING CHECKS</h1>
+        <p class="hero-subtitle">Recognize suspicious messages. Protect your digital identity.</p>
+        <p class="hero-summary">
+          A practical, easy-to-follow cybersecurity awareness report examining common warning signs in
+          suspicious messages, explaining why single clues require careful verification, and outlining
+          five everyday habits to keep personal accounts safer.
+        </p>
+        <div class="hero-actions">
+          <a href="#phishing-analysis" class="btn btn-primary">Inspect Message Analysis</a>
+          <a href="#security-actions" class="btn btn-secondary">Open Security Checklist</a>
+        </div>
+
+        <div class="hero-stats" role="list" aria-label="Report overview">
+          <div class="stat-pill" role="listitem">
+            <span class="stat-value">3</span>
+            <span class="stat-label">Fictional Messages Reviewed</span>
+          </div>
+          <div class="stat-pill" role="listitem">
+            <span class="stat-value">5</span>
+            <span class="stat-label">Personal Security Actions</span>
+          </div>
+          <div class="stat-pill" role="listitem">
+            <span class="stat-value">2</span>
+            <span class="stat-label">Dummy Verification Tests</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Introduction -->
+    <section id="introduction" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Section 01</span>
+          <h2>Understanding Phishing &amp; Everyday Cybersecurity</h2>
+          <p class="section-lead">
+            Digital safety starts with knowing how deceptive messages work and pausing before reacting.
+          </p>
+        </div>
+
+        <div class="intro-grid">
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <h3>What Phishing Is</h3>
+            <p>
+              Phishing is a type of social engineering where someone sends a deceptive email, text
+              message, or chat link pretending to be a trusted person or organization—such as a bank,
+              school, delivery service, or coworker—in order to trick the recipient into sharing
+              passwords, financial details, or opening harmful files.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="8" x2="12" y2="12" />
+                <line x1="12" y1="16" x2="12.01" y2="16" />
+              </svg>
+            </div>
+            <h3>Why Cybersecurity Awareness Matters</h3>
+            <p>
+              Even strong technical tools cannot stop every deceptive message from reaching an inbox.
+              Everyday awareness helps individuals spot subtle warning signs early, protect their
+              personal accounts and finances, and reduce the risk of identity theft or accidental data
+              loss at home, school, or work.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                <line x1="12" y1="9" x2="12" y2="13" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+              </svg>
+            </div>
+            <h3>How Attackers Use Misleading Messages</h3>
+            <p>
+              Attackers often rely on urgency, fear, or surprise—such as claiming a payment is overdue,
+              an account will be locked, or an unexpected invoice is attached. They also copy familiar
+              logos, sender names, or look-alike website addresses so the message feels routine and
+              pushes the reader into acting quickly without checking.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+            </div>
+            <h3>Why Verification Comes First</h3>
+            <p>
+              Visual appearances alone never prove who truly sent a message. A suspicious detail might
+              sometimes come from an honest clerical error or a poorly written genuine notice, while a
+              polished message can still be fraudulent. Checking through an independent, trusted channel
+              confirms the facts before any money, password, or click is put at risk.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Phishing Message Analysis -->
+    <section id="phishing-analysis" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Section 02</span>
+          <h2>Phishing Message Analysis</h2>
+          <p class="section-lead">
+            Evaluation of the three fictional starter-pack examples. Warning signs indicate risk,
+            not automatic proof—each assessment explains uncertainty alongside safe next steps.
+          </p>
+        </div>
+
+        <div class="notice-banner" role="note">
+          <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="16" x2="12" y2="12" />
+            <line x1="12" y1="8" x2="12.01" y2="8" />
+          </svg>
+          <p>
+            <strong>Practice Data Notice:</strong> All three scenarios below are the fictional examples
+            supplied in the starter pack (<code>fictional-messages.md</code>). No real accounts, real
+            links, or personal data are used.
+          </p>
+        </div>
+
+        <div class="analysis-list">
+          <!-- Message 1 -->
+          <article class="analysis-card">
+            <div class="analysis-header">
+              <div class="analysis-title-group">
+                <span class="msg-badge">Fictional Message 01</span>
+                <h3>Urgent Payment Demand to Mismatched Bank Account</h3>
+              </div>
+              <span class="status-pill status-caution">Suspicious &bull; Unconfirmed</span>
+            </div>
+
+            <div class="message-quote">
+              <span class="quote-label">Fictional Message Content (Starter Pack)</span>
+              <blockquote>
+                &ldquo;A message demands urgent payment to a mismatched bank account.&rdquo;
+              </blockquote>
+            </div>
+
+            <div class="analysis-grid">
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                    <line x1="12" y1="9" x2="12" y2="13" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                  </svg>
+                  Suspicious Warning Sign
+                </h4>
+                <p>
+                  High-pressure demand for immediate payment paired with bank account details that do
+                  not match the organization or payee on record.
+                </p>
+              </div>
+
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  </svg>
+                  Why This Feature Is Suspicious
+                </h4>
+                <p>
+                  Payment-redirection scams frequently create artificial urgency to discourage careful
+                  checking while substituting an attacker-controlled bank account. Once funds are
+                  transferred to an unverified account, recovery is often difficult or impossible.
+                </p>
+              </div>
+
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                  </svg>
+                  Why One Clue Alone Does Not Confirm Fraud
+                </h4>
+                <p>
+                  A mismatched account detail or urgent tone by itself does not prove malicious intent.
+                  A legitimate vendor could have recently changed banking providers, used a separate
+                  subsidiary account, or typed an account number incorrectly while facing a genuine
+                  billing deadline. Sender headers and independent confirmation are still missing.
+                </p>
+              </div>
+
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                  Recommended Safe Action
+                </h4>
+                <p>
+                  Pause all payment activity. Contact the organization or individual using a previously
+                  known, trusted phone number or official portal—never using contact details inside
+                  the suspicious message—to confirm whether payment is owed and verify the exact bank
+                  account details.
+                </p>
+              </div>
+            </div>
+
+            <div class="final-assessment">
+              <strong>Final Assessment:</strong>
+              <span>
+                High-risk warning signs present (urgency plus mismatched bank account), but
+                unconfirmed as malicious from the message text alone. Treat as unverified and block
+                payment until confirmed via an independent trusted channel.
+              </span>
+            </div>
+          </article>
+
+          <!-- Message 2 -->
+          <article class="analysis-card">
+            <div class="analysis-header">
+              <div class="analysis-title-group">
+                <span class="msg-badge">Fictional Message 02</span>
+                <h3>Purported College Message Requesting Password</h3>
+              </div>
+              <span class="status-pill status-caution">Suspicious &bull; Unconfirmed</span>
+            </div>
+
+            <div class="message-quote">
+              <span class="quote-label">Fictional Message Content (Starter Pack)</span>
+              <blockquote>
+                &ldquo;A purported college message asks for a password at <code>college-login.example.invalid</code>.&rdquo;
+              </blockquote>
+            </div>
+
+            <div class="analysis-grid">
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                    <line x1="12" y1="9" x2="12" y2="13" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                  </svg>
+                  Suspicious Warning Sign
+                </h4>
+                <p>
+                  A request asking the recipient to submit their password at an unfamiliar or
+                  non-official domain (<code>college-login.example.invalid</code>).
+                </p>
+              </div>
+
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  </svg>
+                  Why This Feature Is Suspicious
+                </h4>
+                <p>
+                  Legitimate institutions rarely ask users to hand over passwords through unsolicited
+                  links, and credential-harvesting attacks commonly host fake sign-in forms on
+                  look-alike domains (such as adding words like <code>-login</code> onto a separate
+                  domain) to steal student or staff credentials.
+                </p>
+              </div>
+
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                  </svg>
+                  Why One Clue Alone Does Not Confirm Fraud
+                </h4>
+                <p>
+                  Seeing an unfamiliar domain or sign-in prompt does not automatically prove an attack
+                  without checking full message context. In rare cases, a campus department might use
+                  a poorly named external vendor portal or send an unclear placeholder notice during a
+                  system test. Appearances alone do not establish the true sender.
+                </p>
+              </div>
+
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                  Recommended Safe Action
+                </h4>
+                <p>
+                  Do not click the link or enter any password on that page. Open a new browser tab and
+                  navigate directly to the college&rsquo;s official bookmarked portal, or contact the
+                  college IT helpdesk through its published directory to verify whether any login
+                  action is genuine.
+                </p>
+              </div>
+            </div>
+
+            <div class="final-assessment">
+              <strong>Final Assessment:</strong>
+              <span>
+                Strong credential-phishing indicators (password request plus non-standard domain), yet
+                not confirmed malicious on a single clue alone. Do not submit credentials; verify
+                independently through the official college portal or IT support.
+              </span>
+            </div>
+          </article>
+
+          <!-- Message 3 -->
+          <article class="analysis-card">
+            <div class="analysis-header">
+              <div class="analysis-title-group">
+                <span class="msg-badge">Fictional Message 03</span>
+                <h3>Surprise Attachment Claiming to Be an Unexpected Invoice</h3>
+              </div>
+              <span class="status-pill status-caution">Suspicious &bull; Unconfirmed</span>
+            </div>
+
+            <div class="message-quote">
+              <span class="quote-label">Fictional Message Content (Starter Pack)</span>
+              <blockquote>
+                &ldquo;A surprise attachment claims to be an invoice you did not expect.&rdquo;
+              </blockquote>
+            </div>
+
+            <div class="analysis-grid">
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                    <line x1="12" y1="9" x2="12" y2="13" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                  </svg>
+                  Suspicious Warning Sign
+                </h4>
+                <p>
+                  An unsolicited file attachment labelled as an invoice when no purchase, service, or
+                  billing notice was expected.
+                </p>
+              </div>
+
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  </svg>
+                  Why This Feature Is Suspicious
+                </h4>
+                <p>
+                  Curiosity and concern about unexpected charges push people to open attachments
+                  quickly. Attackers commonly disguise malware, malicious macro documents, or hidden
+                  HTML credential traps as routine &ldquo;invoices&rdquo; or &ldquo;receipts.&rdquo;
+                </p>
+              </div>
+
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                  </svg>
+                  Why One Clue Alone Does Not Confirm Fraud
+                </h4>
+                <p>
+                  An unexpected invoice attachment is not conclusive proof of malware by itself. A
+                  company could have sent a genuine invoice to the wrong email address by mistake, a
+                  forgotten annual subscription could have renewed, or a colleague may have ordered a
+                  service without notifying you first. File contents and sender authenticity have not
+                  yet been verified.
+                </p>
+              </div>
+
+              <div class="analysis-field">
+                <h4>
+                  <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                  Recommended Safe Action
+                </h4>
+                <p>
+                  Do not download, open, or enable editing/macros on the attachment. Verify independently
+                  by signing in to any relevant service account directly or contacting the supposed
+                  billing sender via an official website or known phone number. If unverified or
+                  suspicious, report and delete the message.
+                </p>
+              </div>
+            </div>
+
+            <div class="final-assessment">
+              <strong>Final Assessment:</strong>
+              <span>
+                Suspicious delivery pattern (unsolicited invoice attachment), though not definitively
+                proven malicious from a single clue. Keep the attachment closed and verify
+                independently before taking any action.
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Five Personal Security Actions -->
+    <section id="security-actions" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Section 03</span>
+          <h2>Five Personal Security Actions</h2>
+          <p class="section-lead">
+            Build everyday resilience against account takeover and phishing by completing these five
+            practical security habits. Check off each item as you review or apply it.
+          </p>
+        </div>
+
+        <!-- Interactive Checklist Progress -->
+        <div class="checklist-toolbar" aria-live="polite">
+          <div class="progress-summary">
+            <div class="progress-text">
+              <strong id="progressCount">0 of 5</strong> personal security actions checked
+            </div>
+            <div class="progress-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="progressBarTrack">
+              <div class="progress-bar-fill" id="progressBarFill"></div>
+            </div>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="resetChecklistBtn">
+            Reset Checklist
+          </button>
+        </div>
+
+        <div class="checklist-grid">
+          <!-- Action 1 -->
+          <article class="action-card" data-action-id="unique-passwords">
+            <label class="action-checkbox-wrap">
+              <input type="checkbox" class="action-checkbox" data-id="unique-passwords" />
+              <span class="custom-checkbox" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span class="action-number">Action 01</span>
+              <span class="action-status-label">Pending</span>
+            </label>
+            <div class="action-body">
+              <div class="action-title-row">
+                <span class="action-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4" />
+                  </svg>
+                </span>
+                <h3>Unique Passwords</h3>
+              </div>
+              <p>
+                Every online account should have its own long, unique password or passphrase. If you
+                reuse the same password across multiple websites and one service suffers a data
+                breach—or if you accidentally enter it on a phishing page—attackers can automatically
+                test that same email and password combination on your email, banking, and social
+                accounts (credential stuffing). Using a reputable password manager makes unique
+                passwords easy to create and store safely.
+              </p>
+            </div>
+          </article>
+
+          <!-- Action 2 -->
+          <article class="action-card" data-action-id="mfa">
+            <label class="action-checkbox-wrap">
+              <input type="checkbox" class="action-checkbox" data-id="mfa" />
+              <span class="custom-checkbox" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span class="action-number">Action 02</span>
+              <span class="action-status-label">Pending</span>
+            </label>
+            <div class="action-body">
+              <div class="action-title-row">
+                <span class="action-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                    <line x1="12" y1="18" x2="12.01" y2="18" />
+                  </svg>
+                </span>
+                <h3>Multi-Factor Authentication (MFA)</h3>
+              </div>
+              <p>
+                Multi-Factor Authentication adds a second verification step beyond just a password—such
+                as an authenticator app code, security prompt, or hardware passkey. Even if a password
+                is leaked or guessed, an attacker without access to your second factor cannot easily
+                sign in. Prioritize turning on MFA for your primary email, financial accounts, cloud
+                storage, and academic or work portals.
+              </p>
+            </div>
+          </article>
+
+          <!-- Action 3 -->
+          <article class="action-card" data-action-id="software-updates">
+            <label class="action-checkbox-wrap">
+              <input type="checkbox" class="action-checkbox" data-id="software-updates" />
+              <span class="custom-checkbox" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span class="action-number">Action 03</span>
+              <span class="action-status-label">Pending</span>
+            </label>
+            <div class="action-body">
+              <div class="action-title-row">
+                <span class="action-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="23 4 23 10 17 10" />
+                    <polyline points="1 20 1 14 7 14" />
+                    <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />
+                  </svg>
+                </span>
+                <h3>Software Updates</h3>
+              </div>
+              <p>
+                Keep your operating system, web browsers, PDF viewers, and everyday apps updated with
+                automatic security patches enabled. Updates fix known security flaws that attackers
+                often try to exploit when a user clicks a malicious link or opens an infected file.
+                Running up-to-date browsers also improves built-in phishing and dangerous-download
+                warnings.
+              </p>
+            </div>
+          </article>
+
+          <!-- Action 4 -->
+          <article class="action-card" data-action-id="link-verification">
+            <label class="action-checkbox-wrap">
+              <input type="checkbox" class="action-checkbox" data-id="link-verification" />
+              <span class="custom-checkbox" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span class="action-number">Action 04</span>
+              <span class="action-status-label">Pending</span>
+            </label>
+            <div class="action-body">
+              <div class="action-title-row">
+                <span class="action-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                  </svg>
+                </span>
+                <h3>Link Verification</h3>
+              </div>
+              <p>
+                Before clicking any link, inspect both the sender&rsquo;s real address (not just the
+                display name) and the exact destination URL by hovering over the link or long-pressing
+                on mobile. Watch for extra hyphens, misspelled domains, or unrelated endings. Whenever a
+                message asks you to log in or fix an account issue, skip the email link and visit the
+                website directly using a trusted bookmark or manual search.
+              </p>
+            </div>
+          </article>
+
+          <!-- Action 5 -->
+          <article class="action-card" data-action-id="account-recovery">
+            <label class="action-checkbox-wrap">
+              <input type="checkbox" class="action-checkbox" data-id="account-recovery" />
+              <span class="custom-checkbox" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span class="action-number">Action 05</span>
+              <span class="action-status-label">Pending</span>
+            </label>
+            <div class="action-body">
+              <div class="action-title-row">
+                <span class="action-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                    <path d="M3 3v5h5" />
+                  </svg>
+                </span>
+                <h3>Account Recovery</h3>
+              </div>
+              <p>
+                Review and update your backup email address, recovery phone number, and printed or
+                offline MFA backup codes so you never lose access if your phone is lost or an account is
+                locked. Ensure your recovery email itself is strongly protected with a unique password
+                and MFA, and avoid predictable security-question answers that could be guessed from
+                public profiles.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Security Awareness -->
+    <section id="think-before-click" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Section 04</span>
+          <h2>THINK BEFORE YOU CLICK</h2>
+          <p class="section-lead">
+            Five practical everyday habits to slow down social engineering attempts and keep digital
+            interactions deliberate and safe.
+          </p>
+        </div>
+
+        <div class="habits-grid">
+          <article class="habit-card">
+            <div class="habit-num">01</div>
+            <h3>Verify Unexpected Messages Independently</h3>
+            <p>
+              If a message arrives out of the blue requesting money, sensitive details, or account
+              changes, confirm it through a separate trusted path—such as a known official phone
+              number or bookmarked portal—rather than replying inside the same thread.
+            </p>
+          </article>
+
+          <article class="habit-card">
+            <div class="habit-num">02</div>
+            <h3>Avoid Sharing Passwords and Verification Codes</h3>
+            <p>
+              Never share your password, PIN, or one-time MFA verification code with anyone via email,
+              text, or chat—even if the sender claims to be IT support, a bank representative, or an
+              instructor.
+            </p>
+          </article>
+
+          <article class="habit-card">
+            <div class="habit-num">03</div>
+            <h3>Do Not Trust Urgent Messages Automatically</h3>
+            <p>
+              Phrases like &ldquo;act within 30 minutes&rdquo; or &ldquo;account will be deleted
+              today&rdquo; are classic pressure tactics. Treat artificial urgency as a signal to pause
+              and double-check rather than rush.
+            </p>
+          </article>
+
+          <article class="habit-card">
+            <div class="habit-num">04</div>
+            <h3>Check Website Addresses Carefully</h3>
+            <p>
+              Inspect the full domain name right before the first single slash (<code>/</code>).
+              Look out for subtle misspellings, extra words, or unfamiliar endings before typing any
+              personal information.
+            </p>
+          </article>
+
+          <article class="habit-card">
+            <div class="habit-num">05</div>
+            <h3>Report Suspicious Messages Appropriately</h3>
+            <p>
+              Use your email provider&rsquo;s phishing report button or notify your school or
+              workplace IT security team. Reporting suspicious messages helps protect teammates and
+              stops similar lures from reaching others.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Testing -->
+    <section id="testing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Section 05</span>
+          <h2>Testing &amp; Verification</h2>
+          <p class="section-lead">
+            Two structured dummy-data test cases verifying how the analysis checklist handles both an
+            ordinary message and a suspicious boundary/failure message.
+          </p>
+        </div>
+
+        <div class="test-grid">
+          <!-- Test Case 1 -->
+          <article class="test-card">
+            <div class="test-header">
+              <div>
+                <span class="test-type test-normal">Test Case 1 &bull; Normal Case</span>
+                <h3>Ordinary Routine Schedule Reminder</h3>
+              </div>
+              <span class="test-badge test-pass">Verified</span>
+            </div>
+
+            <div class="dummy-sample">
+              <span class="quote-label">Dummy Test Input (Fictional Only)</span>
+              <p>
+                <strong>From:</strong> <code>cohort-updates@training.example</code><br />
+                <strong>Subject:</strong> Weekly Study Group Timing<br />
+                <strong>Body:</strong> &ldquo;Hi team, our regular Friday study check-in remains at
+                4:00 PM on the usual official calendar. No reply or login is needed.&rdquo;
+              </p>
+            </div>
+
+            <dl class="test-details">
+              <div>
+                <dt>What Was Tested</dt>
+                <dd>
+                  Applying the phishing warning-sign checklist to an expected, low-risk informational
+                  message with no urgent payment demand, no password request, no unexpected
+                  attachment, and no external sign-in link.
+                </dd>
+              </div>
+              <div>
+                <dt>Expected Result</dt>
+                <dd>
+                  The analysis should explain that no obvious warning sign was identified, while still
+                  recommending independent verification if any details ever seem unusual or unexpected.
+                </dd>
+              </div>
+              <div>
+                <dt>Actual Result</dt>
+                <dd>
+                  Zero warning signs were flagged (routine sender domain <code>training.example</code>,
+                  no urgency, no credential or payment demand, no attachments). The assessment noted
+                  the message appears ordinary while still advising checking the official calendar
+                  directly if confirmation is needed.
+                </dd>
+              </div>
+              <div>
+                <dt>What Was Changed</dt>
+                <dd>
+                  Added explicit guidance in the report and UI clarifying that &ldquo;no obvious
+                  warning signs&rdquo; is not a lifetime guarantee of safety—staying observant and
+                  confirming via official channels remains good practice.
+                </dd>
+              </div>
+              <div>
+                <dt>One Thing Learned</dt>
+                <dd>
+                  Balanced security checks avoid false alarms on ordinary messages while keeping
+                  independent verification habits consistent.
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <!-- Test Case 2 -->
+          <article class="test-card">
+            <div class="test-header">
+              <div>
+                <span class="test-type test-boundary">Test Case 2 &bull; Boundary / Failure Case</span>
+                <h3>Unexpected Urgent Notice with Suspicious Link</h3>
+              </div>
+              <span class="test-badge test-flagged">Flagged &amp; Blocked</span>
+            </div>
+
+            <div class="dummy-sample">
+              <span class="quote-label">Dummy Test Input (Fictional Only)</span>
+              <p>
+                <strong>From:</strong> <code>security-notice@portal-alert.example.invalid</code><br />
+                <strong>Subject:</strong> URGENT: Account Suspension in 20 Minutes<br />
+                <strong>Body:</strong> &ldquo;Your account will be permanently locked unless you
+                confirm your password immediately at
+                <code>https://verify-account.example.invalid/login</code>.&rdquo;
+              </p>
+            </div>
+
+            <dl class="test-details">
+              <div>
+                <dt>What Was Tested</dt>
+                <dd>
+                  Evaluating a high-pressure message combining artificial urgency, an unexpected
+                  account-lockout threat, a password request, and an unfamiliar link domain.
+                </dd>
+              </div>
+              <div>
+                <dt>Expected Result</dt>
+                <dd>
+                  The analysis should flag the warning signs and recommend not interacting with the
+                  link until independently verified through an official channel.
+                </dd>
+              </div>
+              <div>
+                <dt>Actual Result</dt>
+                <dd>
+                  Multiple warning signs were flagged: urgent 20-minute countdown pressure, unsolicited
+                  password confirmation demand, and suspicious unverified domain
+                  (<code>verify-account.example.invalid</code>). The recommended action blocked clicking
+                  the link and directed verification through the official site or helpdesk.
+                </dd>
+              </div>
+              <div>
+                <dt>What Was Changed</dt>
+                <dd>
+                  Refined each analysis card to separate the suspicious warning sign from the
+                  uncertainty explanation so the report clearly warns against interacting with risky
+                  links without overclaiming absolute proof from text alone.
+                </dd>
+              </div>
+              <div>
+                <dt>One Thing Learned</dt>
+                <dd>
+                  Combining urgency with an unverified sign-in link is a reliable red flag to stop,
+                  leave the link unclicked, and check independently.
+                </dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+
+        <!-- Interactive Dummy Check Simulation -->
+        <div class="simulator-box">
+          <div class="simulator-head">
+            <div>
+              <h3>Interactive Dummy Test Runner</h3>
+              <p>Run the built-in checklist evaluation on the two fictional test cases above.</p>
+            </div>
+            <div class="simulator-buttons">
+              <button type="button" class="btn btn-secondary btn-sm" id="runNormalTest">
+                Run Test Case 1 (Normal)
+              </button>
+              <button type="button" class="btn btn-primary btn-sm" id="runBoundaryTest">
+                Run Test Case 2 (Boundary)
+              </button>
+            </div>
+          </div>
+          <div class="simulator-output" id="simulatorOutput" aria-live="polite">
+            <p class="simulator-placeholder">
+              Select a test case button to view its live checklist evaluation result (uses dummy data only).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Conclusion -->
+    <section id="conclusion" class="section section-alt">
+      <div class="container">
+        <div class="conclusion-card">
+          <span class="section-tag">Section 06</span>
+          <h2>Conclusion</h2>
+          <p>
+            Everyday cybersecurity is built on consistent, thoughtful habits rather than specialized
+            technical knowledge alone. As the three fictional examples demonstrate, suspicious clues—such
+            as urgent payment demands to mismatched bank accounts, unsolicited password prompts on
+            unfamiliar domains, and unexpected invoice attachments—are strong reasons to pause, even
+            when a single clue on its own cannot prove malicious intent with certainty.
+          </p>
+          <p>
+            By pairing careful message verification with five core personal protections—unique passwords,
+            multi-factor authentication, timely software updates, careful link inspection, and up-to-date
+            account recovery—individuals dramatically lower their exposure to phishing and account
+            takeover. Practicing the habit to <strong>Think Before You Click</strong>, verifying
+            unexpected requests through trusted independent channels, and reporting suspicious messages
+            protects not only your own digital identity, but also the wider community you work and learn
+            with.
+          </p>
+          <div class="conclusion-footer">
+            <a href="#top" class="btn btn-outline btn-sm">Back to Top</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>EVERYDAY SECURITY &amp; PHISHING CHECKS</strong> &mdash; EdBytes Internship Milestone 2
+      </p>
+      <p class="footer-note">
+        Educational awareness report using fictional examples and dummy test data only. No real
+        credentials, accounts, or private records are included.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
